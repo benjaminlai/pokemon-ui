@@ -11,20 +11,13 @@ export const GET_POKEMON_BY_NAME = gql`
     pokemon(name: $name) {
       id
       name
-      number
-      types
-      image
-      height
+      baseExperience
+      order
       weight
-      description
-      abilities
-      stats {
-        hp
-        attack
-        defense
-        specialAttack
-        specialDefense
-        speed
+      sprites {
+        frontShiny
+        frontDefault
+        backShiny
       }
     }
   }
@@ -35,20 +28,13 @@ export const GET_POKEMON_BY_NUMBER = gql`
     pokemon(number: $number) {
       id
       name
-      number
-      types
-      image
-      height
+      baseExperience
+      order
       weight
-      description
-      abilities
-      stats {
-        hp
-        attack
-        defense
-        specialAttack
-        specialDefense
-        speed
+      sprites {
+        frontShiny
+        frontDefault
+        backShiny
       }
     }
   }

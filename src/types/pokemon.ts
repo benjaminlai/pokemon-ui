@@ -1,23 +1,16 @@
-export interface PokemonStats {
-  hp: number;
-  attack: number;
-  defense: number;
-  specialAttack: number;
-  specialDefense: number;
-  speed: number;
+export interface PokemonSprites {
+  frontShiny: string;
+  frontDefault: string;
+  backShiny: string;
 }
 
 export interface Pokemon {
   id: string;
   name: string;
-  number: number;
-  types: string[];
-  image: string;
-  height: number;
+  baseExperience: number;
+  order: number;
   weight: number;
-  description: string;
-  abilities: string[];
-  stats: PokemonStats;
+  sprites: PokemonSprites;
 }
 
 export interface PokemonQueryResponse {
